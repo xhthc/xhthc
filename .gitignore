@@ -1,0 +1,8 @@
+preview.html
+.cache/
+__pycache__/
+.venv/
+/avatar.png
+/avatar.jpg
+/avatar.jpeg
+/avatar.webp
