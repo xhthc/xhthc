@@ -77,19 +77,58 @@ class ProfileTests(unittest.TestCase):
                         self.assertEqual(bytes(im.getpalette()[:6]).hex(), expected)
                         self.assertIn('pixelated', svg)
 
+    def test_none_uses_full_width_without_image_or_placeholder(self):
+        for theme in profile.THEMES:
+            svg = profile.profile_card(CONFIG, theme, None, 'none', STATS)
+            root = profile.validate(svg)
+            self.assertNotIn('data:image', svg)
+            self.assertEqual({e.tag.split('}')[-1] for e in root.iter()}, {'svg', 'title', 'rect', 'text', 'line'})
+            self.assertEqual(len(root.findall('./{*}rect')), 1)
+            lines = root.findall('./{*}line')
+            self.assertEqual([(e.get('x1'), e.get('x2')) for e in lines], [('40', '984')] * 2)
+            positions = {e.text: (float(e.get('x')), float(e.get('y'))) for e in root.findall('./{*}text')}
+            self.assertEqual(positions[CONFIG['identity']][0], 40)
+            self.assertEqual(positions[CONFIG['identity']][1], positions[CONFIG['login']][1])
+            self.assertIn(CONFIG['bio'], positions)
+            self.assertIn(f'{CONFIG["location"]}, UTC{CONFIG["utc_offset_hours"]:+d}', positions)
+            for left, right in [('System', 'Models'), ('Languages', 'Spoken'), ('Tools', 'Links')]:
+                self.assertEqual(positions[left][1], positions[right][1])
+                self.assertLess(positions[left][0], positions[right][0])
+                for key in (left, right):
+                    self.assertEqual(positions[key][1], positions[CONFIG['rows'][key]][1])
+            for i, (value, label) in enumerate(zip(('10', '4', '1,234', '8d'),
+                                                  ('Repos · 7 contrib', 'Stars', 'Commits', 'Streak'))):
+                self.assertEqual(positions[value][0], 40 + i * 236)
+                self.assertEqual(positions[value][0], positions[label][0])
+                self.assertLess(positions[value][1], positions[label][1])
+
     def test_action_can_render_vector_only_without_the_portrait_server(self):
         with (TemporaryDirectory(dir=ROOT) as folder, patch.object(profile, 'ROOT', Path(folder)),
               patch.dict(os.environ, GITHUB_ACTIONS='true', GITHUB_TOKEN='test'),
               patch.object(portrait, 'load', side_effect=OSError('offline')),
               patch.object(github, 'fetch', return_value=(STATS.copy(), {}, {})),
               patch.object(github, 'fetch_builds', return_value=BUILDS), redirect_stdout(StringIO())):
-            cfg = dict(CONFIG, avatar=dict(CONFIG['avatar'], mode='monogram'))
+            for mode in ('none', 'monogram'):
+                cfg = dict(CONFIG, avatar=dict(CONFIG['avatar'], mode=mode))
+                (Path(folder) / 'profile.config.json').write_text(json.dumps(cfg), encoding='utf-8')
+                profile.main()
+                for theme in profile.THEMES:
+                    top = Path(folder) / 'assets' / f'profile-{theme}.svg'
+                    self.assertNotIn('<image', top.read_text(encoding='utf-8'))
+            self.assertFalse((Path(folder) / 'preview.html').exists())
+
+    def test_none_preview_works_without_a_cached_portrait_or_network(self):
+        cfg = dict(CONFIG, avatar=dict(CONFIG['avatar'], mode='none', source='github'))
+        with (TemporaryDirectory(dir=ROOT) as folder, patch.object(profile, 'ROOT', Path(folder)),
+              patch.object(portrait, 'ROOT', Path(folder)), patch.dict(os.environ, GITHUB_ACTIONS='', GITHUB_TOKEN='test'),
+              patch.object(portrait, 'urlopen', side_effect=AssertionError('unexpected avatar request')),
+              patch.object(github, 'fetch', return_value=(STATS.copy(), {}, {})),
+              patch.object(github, 'fetch_builds', return_value=BUILDS), redirect_stdout(StringIO())):
             (Path(folder) / 'profile.config.json').write_text(json.dumps(cfg), encoding='utf-8')
             profile.main()
-            for theme in profile.THEMES:
-                top = Path(folder) / 'assets' / f'profile-{theme}.svg'
-                self.assertNotIn('<image', top.read_text(encoding='utf-8'))
-            self.assertFalse((Path(folder) / 'preview.html').exists())
+            html = (Path(folder) / 'preview.html').read_text(encoding='utf-8')
+            self.assertIn('id="none" checked', html)
+            self.assertNotIn('id="framed-avatar"', html)
 
     def test_leap_month_uses_elapsed_days_and_streak_crosses_boundary(self):
         days = {date(2024, 1, 31): 9, date(2024, 2, 1): 2, date(2024, 2, 2): 5,
@@ -236,8 +275,9 @@ class ProfileTests(unittest.TestCase):
         readme = profile.readme(CONFIG)
         self.assertEqual(readme.count('<picture>'), 2)
         self.assertEqual(readme.count('href="https://noiz.bio/fs0x1337"'), 2)
-        html = profile.preview(CONFIG, IMAGE, STATS)
-        self.assertEqual(html.count('name="portrait"'), 3)
+        html = profile.preview(dict(CONFIG, avatar=dict(CONFIG['avatar'], mode='none')), IMAGE, STATS)
+        self.assertEqual(html.count('name="portrait"'), 4)
+        self.assertIn('id="none" checked', html)
         self.assertNotIn('<script', html)
         workflow = (ROOT / '.github/workflows/update-profile.yml').read_text(encoding='utf-8')
         for name in ('profile', 'telemetry'):

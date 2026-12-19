@@ -2,10 +2,10 @@
   "login": "xhthc",
   "identity": "fs:(0x1337)",
   "bio": "CEO of mental illness",
-  "location": "Orenburg, Russia",
+  "location": "Orenburg",
   "utc_offset_hours": 5,
   "avatar": {
-    "mode": "framed-avatar",
+    "mode": "none",
     "source": "github",
     "github": "https://avatars.githubusercontent.com/u/36983437?v=4",
     "noiz": "https://r2.noiz.bio/avatar/a5fb0386-d6ae-47cf-bdfb-0ebce33424d3/1793671310929/1920.webp",
@@ -18,7 +18,7 @@
     "Tools": "OpenCode, Antigravity, Git",
     "Models": "Astra, Gemini, Claude",
     "Spoken": "Russian, English",
-    "Links": "noiz.bio/fs0x1337 · @fs0x1337 (TG, X) · vk.ru/fs0x1337"
+    "Links": "noiz.bio/fs0x1337 · @fs0x1337 · vk.ru/fs0x1337"
   },
   "links": {
     "noiz.bio/fs0x1337": "https://noiz.bio/fs0x1337",

@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-MODES = ('framed-avatar', 'dither-1bit', 'monogram')
+MODES = ('none', 'framed-avatar', 'dither-1bit', 'monogram')
 
 
 def load_image(data):
@@ -18,17 +18,21 @@ def load_image(data):
         return ImageOps.exif_transpose(image).convert('RGB')
 
 
-def load(config):
+def load(config, *, cache_only=False):
     if config['source'] == 'local':
         for ext in ('png', 'jpg', 'jpeg', 'webp'):
             path = ROOT / f'avatar.{ext}'
             if path.is_file():
                 return load_image(path.read_bytes())
+        if cache_only:
+            return None
         raise FileNotFoundError('Local source requires avatar.png, .jpg, .jpeg or .webp')
     url = config[config['source']]
     if not url.startswith('https://'):
         raise ValueError('Avatar URLs must use HTTPS')
     cache = ROOT / '.cache' / 'avatars' / sha256(url.encode()).hexdigest()[:16]
+    if cache_only:
+        return load_image(cache.read_bytes()) if cache.is_file() else None
     try:
         with urlopen(Request(url, headers={'User-Agent': 'profile-readme'}), timeout=20) as response:
             data = response.read(10_000_001)
