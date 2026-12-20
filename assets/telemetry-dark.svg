@@ -4,14 +4,14 @@
 <line x1="573.5" y1="1" x2="573.5" y2="359" stroke="#24292f" stroke-width="1"/>
 <text x="40" y="48" font-size="22" text-anchor="start" fill="#e6edf3" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Commits</text>
 <text x="147" y="48" font-size="15.5" text-anchor="start" fill="#8b949e">· December 2026</text>
-<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#8b949e" textLength="502" lengthAdjust="spacingAndGlyphs">43 this month · peak 12 (Dec 19) · 6 active days · 2.1/day</text>
+<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#8b949e" textLength="502" lengthAdjust="spacingAndGlyphs">44 this month · peak 12 (Dec 19) · 6 active days · 2.2/day</text>
 <line x1="68" y1="293.5" x2="522" y2="293.5" stroke="#24292f" stroke-width="1"/>
 <text x="54" y="297.5" font-size="13.5" text-anchor="end" fill="#8b949e">0</text>
 <line x1="68" y1="208.5" x2="522" y2="208.5" stroke="#24292f" stroke-width="1"/>
 <text x="54" y="212.5" font-size="13.5" text-anchor="end" fill="#8b949e">6</text>
 <line x1="68" y1="123.5" x2="522" y2="123.5" stroke="#24292f" stroke-width="1"/>
 <text x="54" y="127.5" font-size="13.5" text-anchor="end" fill="#8b949e">12</text>
-<polyline points="68.00,293.50 91.89,293.50 115.79,293.50 139.68,293.50 163.58,293.50 187.47,293.50 211.37,293.50 235.26,293.50 259.16,293.50 283.05,293.50 306.95,293.50 330.84,293.50 354.74,279.33 378.63,293.50 402.53,293.50 426.42,151.83 450.32,194.33 474.21,151.83 498.11,123.50 522.00,251.00" stroke="#58a6ff" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<polyline points="68.00,293.50 91.89,293.50 115.79,293.50 139.68,293.50 163.58,293.50 187.47,293.50 211.37,293.50 235.26,293.50 259.16,293.50 283.05,293.50 306.95,293.50 330.84,293.50 354.74,279.33 378.63,293.50 402.53,293.50 426.42,151.83 450.32,194.33 474.21,151.83 498.11,123.50 522.00,236.83" stroke="#58a6ff" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
 <text x="68" y="326.5" font-size="13.5" text-anchor="middle" fill="#8b949e">1</text>
 <text x="139.684" y="326.5" font-size="13.5" text-anchor="middle" fill="#8b949e">4</text>
 <text x="211.368" y="326.5" font-size="13.5" text-anchor="middle" fill="#8b949e">7</text>
