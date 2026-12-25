@@ -4,21 +4,20 @@
 <line x1="573.5" y1="1" x2="573.5" y2="359" stroke="#d0d7de" stroke-width="1"/>
 <text x="40" y="48" font-size="22" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Commits</text>
 <text x="147" y="48" font-size="15.5" text-anchor="start" fill="#57606a">· December 2026</text>
-<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#57606a" textLength="502" lengthAdjust="spacingAndGlyphs">73 this month · peak 16 (Dec 20) · 9 active days · 3.0/day</text>
+<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#57606a" textLength="502" lengthAdjust="spacingAndGlyphs">73 this month · peak 16 (Dec 20) · 9 active days · 2.9/day</text>
 <line x1="68" y1="293.5" x2="522" y2="293.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="297.5" font-size="13.5" text-anchor="end" fill="#57606a">0</text>
 <line x1="68" y1="208.5" x2="522" y2="208.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="212.5" font-size="13.5" text-anchor="end" fill="#57606a">8</text>
 <line x1="68" y1="123.5" x2="522" y2="123.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="127.5" font-size="13.5" text-anchor="end" fill="#57606a">16</text>
-<polyline points="68.00,293.50 87.74,293.50 107.48,293.50 127.22,293.50 146.96,293.50 166.70,293.50 186.43,293.50 206.17,293.50 225.91,293.50 245.65,293.50 265.39,293.50 285.13,293.50 304.87,282.88 324.61,293.50 344.35,293.50 364.09,187.25 383.83,219.12 403.57,187.25 423.30,166.00 443.04,123.50 462.78,240.38 482.52,240.38 502.26,219.12 522.00,293.50" stroke="#0969da" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<polyline points="68.00,293.50 86.92,293.50 105.83,293.50 124.75,293.50 143.67,293.50 162.58,293.50 181.50,293.50 200.42,293.50 219.33,293.50 238.25,293.50 257.17,293.50 276.08,293.50 295.00,282.88 313.92,293.50 332.83,293.50 351.75,187.25 370.67,219.12 389.58,187.25 408.50,166.00 427.42,123.50 446.33,240.38 465.25,240.38 484.17,219.12 503.08,293.50 522.00,293.50" stroke="#0969da" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
 <text x="68" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">1</text>
-<text x="127.217" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">4</text>
-<text x="186.435" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">7</text>
-<text x="245.652" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">10</text>
-<text x="304.87" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">13</text>
-<text x="364.087" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">16</text>
-<text x="423.304" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">19</text>
+<text x="143.667" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">5</text>
+<text x="219.333" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">9</text>
+<text x="295" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">13</text>
+<text x="370.667" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">17</text>
+<text x="446.333" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">21</text>
 <text x="522" y="326.5" font-size="13.5" text-anchor="middle" fill="#1f2328">Today</text>
 <text x="608" y="48" font-size="22" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Projects</text>
 <text x="608" y="81" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">arcframe</text>
