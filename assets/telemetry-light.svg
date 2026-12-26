@@ -4,20 +4,20 @@
 <line x1="573.5" y1="1" x2="573.5" y2="359" stroke="#d0d7de" stroke-width="1"/>
 <text x="40" y="48" font-size="22" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Commits</text>
 <text x="147" y="48" font-size="15.5" text-anchor="start" fill="#57606a">· December 2026</text>
-<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#57606a" textLength="502" lengthAdjust="spacingAndGlyphs">73 this month · peak 16 (Dec 20) · 9 active days · 2.9/day</text>
+<text x="40" y="81" font-size="14.5" text-anchor="start" fill="#57606a" textLength="502" lengthAdjust="spacingAndGlyphs">73 this month · peak 16 (Dec 20) · 9 active days · 2.7/day</text>
 <line x1="68" y1="293.5" x2="522" y2="293.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="297.5" font-size="13.5" text-anchor="end" fill="#57606a">0</text>
 <line x1="68" y1="208.5" x2="522" y2="208.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="212.5" font-size="13.5" text-anchor="end" fill="#57606a">8</text>
 <line x1="68" y1="123.5" x2="522" y2="123.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="54" y="127.5" font-size="13.5" text-anchor="end" fill="#57606a">16</text>
-<polyline points="68.00,293.50 86.92,293.50 105.83,293.50 124.75,293.50 143.67,293.50 162.58,293.50 181.50,293.50 200.42,293.50 219.33,293.50 238.25,293.50 257.17,293.50 276.08,293.50 295.00,282.88 313.92,293.50 332.83,293.50 351.75,187.25 370.67,219.12 389.58,187.25 408.50,166.00 427.42,123.50 446.33,240.38 465.25,240.38 484.17,219.12 503.08,293.50 522.00,293.50" stroke="#0969da" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<polyline points="68.00,293.50 85.46,293.50 102.92,293.50 120.38,293.50 137.85,293.50 155.31,293.50 172.77,293.50 190.23,293.50 207.69,293.50 225.15,293.50 242.62,293.50 260.08,293.50 277.54,293.50 295.00,293.50 312.46,293.50 329.92,187.25 347.38,219.12 364.85,187.25 382.31,166.00 399.77,123.50 417.23,240.38 434.69,240.38 452.15,219.12 469.62,293.50 487.08,293.50 504.54,293.50 522.00,282.88" stroke="#0969da" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
 <text x="68" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">1</text>
-<text x="143.667" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">5</text>
-<text x="219.333" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">9</text>
-<text x="295" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">13</text>
-<text x="370.667" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">17</text>
-<text x="446.333" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">21</text>
+<text x="137.846" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">5</text>
+<text x="207.692" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">9</text>
+<text x="277.538" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">13</text>
+<text x="347.385" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">17</text>
+<text x="417.231" y="326.5" font-size="13.5" text-anchor="middle" fill="#57606a">21</text>
 <text x="522" y="326.5" font-size="13.5" text-anchor="middle" fill="#1f2328">Today</text>
 <text x="608" y="48" font-size="22" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Projects</text>
 <text x="608" y="81" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">arcframe</text>
@@ -25,30 +25,22 @@
 <text x="984" y="81" font-size="14" text-anchor="end" fill="#57606a">1 star</text>
 <line x1="608" y1="115.5" x2="984" y2="115.5" stroke="#d0d7de" stroke-width="1"/>
 <text x="888" y="81" font-size="14" text-anchor="end" fill="#57606a">Java</text>
-<text x="608" y="140" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Knoxframe</text>
-<text x="608" y="162" font-size="13.5" text-anchor="start" fill="#57606a">Updated Dec 15, 2026</text>
+<text x="608" y="140" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">MediaLatch</text>
+<text x="608" y="162" font-size="13.5" text-anchor="start" fill="#57606a">v3.2.1</text>
 <text x="984" y="140" font-size="14" text-anchor="end" fill="#57606a">1 star</text>
 <line x1="608" y1="174.5" x2="984" y2="174.5" stroke="#d0d7de" stroke-width="1"/>
-<text x="888" y="140" font-size="14" text-anchor="end" fill="#57606a">Rust</text>
-<text x="608" y="199" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">MediaLatch</text>
-<text x="608" y="221" font-size="13.5" text-anchor="start" fill="#57606a">v3.2.1</text>
-<text x="984" y="199" font-size="14" text-anchor="end" fill="#57606a">1 star</text>
-<line x1="608" y1="233.5" x2="984" y2="233.5" stroke="#d0d7de" stroke-width="1"/>
-<text x="888" y="199" font-size="14" text-anchor="end" fill="#57606a">JavaScript</text>
+<text x="888" y="140" font-size="14" text-anchor="end" fill="#57606a">JavaScript</text>
 <text x="608" y="270" font-size="21" text-anchor="start" fill="#1f2328" font-weight="bold" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Languages</text>
-<rect x="608.00" y="287" width="304.83" height="4" fill="#0969da"/>
+<rect x="608.00" y="287" width="311.34" height="4" fill="#0969da"/>
 <text x="608" y="316" font-size="13.5" text-anchor="start" fill="#1f2328" textLength="62" lengthAdjust="spacingAndGlyphs">JavaScript</text>
-<text x="608" y="337" font-size="13.5" text-anchor="start" fill="#57606a">80.7%</text>
-<rect x="912.83" y="287" width="28.05" height="4" fill="#57606a"/>
+<text x="608" y="337" font-size="13.5" text-anchor="start" fill="#57606a">82.5%</text>
+<rect x="919.34" y="287" width="28.65" height="4" fill="#57606a"/>
 <text x="682" y="316" font-size="13.5" text-anchor="start" fill="#1f2328" textLength="60" lengthAdjust="spacingAndGlyphs">TypeScript</text>
-<text x="682" y="337" font-size="13.5" text-anchor="start" fill="#57606a">7.4%</text>
-<rect x="940.88" y="287" width="27.46" height="4" fill="#6e7781"/>
+<text x="682" y="337" font-size="13.5" text-anchor="start" fill="#57606a">7.6%</text>
+<rect x="947.99" y="287" width="28.05" height="4" fill="#6e7781"/>
 <text x="754" y="316" font-size="13.5" text-anchor="start" fill="#1f2328">Java</text>
-<text x="754" y="337" font-size="13.5" text-anchor="start" fill="#57606a">7.3%</text>
-<rect x="968.34" y="287" width="7.85" height="4" fill="#d0d7de"/>
-<text x="862" y="316" font-size="13.5" text-anchor="start" fill="#1f2328">Rust</text>
+<text x="754" y="337" font-size="13.5" text-anchor="start" fill="#57606a">7.4%</text>
+<rect x="976.03" y="287" width="7.97" height="4" fill="#d0d7de"/>
+<text x="862" y="316" font-size="13.5" text-anchor="start" fill="#1f2328">CSS</text>
 <text x="862" y="337" font-size="13.5" text-anchor="start" fill="#57606a">2.1%</text>
-<rect x="976.20" y="287" width="7.80" height="4" fill="#1f2328"/>
-<text x="925" y="316" font-size="13.5" text-anchor="start" fill="#1f2328">CSS</text>
-<text x="925" y="337" font-size="13.5" text-anchor="start" fill="#57606a">2.1%</text>
 </svg>
