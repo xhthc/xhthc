@@ -26,7 +26,7 @@
     "X": "https://x.com/fs0x1337",
     "VK": "https://vk.ru/fs0x1337"
   },
-  "featured_repos": ["xhthc/arcframe", "xhthc/knoxframe", "NoizWorks/MediaLatch"],
+  "featured_repos": ["xhthc/arcframe", "NoizWorks/MediaLatch"],
   "language_fallback": {"NoizWorks/MediaLatch": null},
   "labels": {
     "repos": "Repos", "contrib": "contrib", "stars": "Stars", "commits": "Commits", "streak": "Streak",
